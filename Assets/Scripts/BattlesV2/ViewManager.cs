@@ -4,6 +4,7 @@ using UnityEngine;
 public class ViewManager : MonoBehaviour
 {
     public BattleDataForOnline battleDataForOnline;
+    public event Action<Game.Network.V2.PresentationEvent> PresentationReceived;
     public event Action skill_used;
     public event Action targeted;
     public event Action damaged;
@@ -66,6 +67,7 @@ public class ViewManager : MonoBehaviour
     public void ChangeView(string type)
     {
         if (this == null || !isActiveAndEnabled) return;
+        if (CurrentEvent != null) PresentationReceived?.Invoke(CurrentEvent);
         switch(type)
         {
             case BattleDataForOnline.StateSyncType : state_synced?.Invoke(); break;

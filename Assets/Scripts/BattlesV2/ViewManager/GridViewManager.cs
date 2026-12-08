@@ -16,12 +16,9 @@ public class GridViewManager : MonoBehaviour
     }
     public void ShowGrid()
     {
-        // battleDataForOnlineに変更があるグリッドが書かれるのでそれを参照してグリッドの変更を行う
-        while(battleDataForOnline.uniqueGrids.Count != 0)
-        {
-            ShowOneGrid(battleDataForOnline.uniqueGrids[0].position, battleDataForOnline.uniqueGrids[0].gridType);
-            battleDataForOnline.uniqueGrids.RemoveAt(0);
-        }
+        InitializeGrid(8, 5);
+        foreach (var tile in battleDataForOnline.uniqueGrids)
+            ShowOneGrid(tile.position, tile.gridType);
     }
     public void InitializeGrid(int x, int y) // グリッドの初期化
     {
@@ -49,9 +46,9 @@ public class GridViewManager : MonoBehaviour
             Grid grid = gridObj.GetComponent<Grid>();
             if (grid != null)
             {
+                grid.position = position;
                 grid.Initialize(this);
             }
-            grid.position = position;
         }
     }
     public void ShowOneGrid(Vector2 grid_position, int grid_id) // 一つのグリッドの更新

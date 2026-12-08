@@ -19,15 +19,19 @@ public class CharacterObject : MonoBehaviour
     }
     public void Move(int moved_object_num, Vector2 new_position)
     {
-        Vector2 now_position = transform.position;
-        if(moved_object_num == object_num)
+        if (moved_object_num != object_num) return;
+        StopAllCoroutines();
+        StartCoroutine(Slide(transform, new_position, move_time));
+    }
+
+    public static System.Collections.IEnumerator Slide(Transform piece, Vector2 destination, float duration)
+    {
+        var origin = piece.position;
+        for (float elapsed = 0; elapsed < duration; elapsed += Time.unscaledDeltaTime)
         {
-            float time = 0;
-        while(time < move_time)
-        {
-            time += Time.deltaTime;
-            transform.position = now_position + (new_position - now_position)* time / move_time;
+            piece.position = Vector2.Lerp(origin, destination, elapsed / duration);
+            yield return null;
         }
-        }
+        piece.position = destination;
     }
 }

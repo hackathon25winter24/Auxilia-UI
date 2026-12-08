@@ -20,7 +20,7 @@ public class RoomUIManager : MonoBehaviour
     public TMP_InputField renameRoomText;
     [SerializeField] TextMeshProUGUI roomNameText;
     private TextMeshProUGUI startBattleButtonText;
-    private Button startButton;
+    [SerializeField] private Button startButton;
     private GameObject editButton;
     private RoomUseCase useCase;
     private bool navigating;
@@ -29,9 +29,7 @@ public class RoomUIManager : MonoBehaviour
     {
         try
         {
-            var button = GameObject.Find("StartBattleButton");
-            startButton = button?.GetComponent<Button>();
-            startBattleButtonText = button?.GetComponentInChildren<TextMeshProUGUI>();
+            startBattleButtonText = startButton.GetComponentInChildren<TextMeshProUGUI>();
             editButton = GameObject.Find("EditButton");
             int id = roomData.room_id;
             useCase = NetworkManager.Instance.ConfigureRoom(roomData);

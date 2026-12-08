@@ -4186,6 +4186,7 @@ MonoBehaviour:
   renameRoomUI: {fileID: 1336134750}
   renameRoomText: {fileID: 291271055}
   roomNameText: {fileID: 862018323}
+  startButton: {fileID: 1575095195}
 --- !u!4 &1053060124
 Transform:
   m_ObjectHideFlags: 0

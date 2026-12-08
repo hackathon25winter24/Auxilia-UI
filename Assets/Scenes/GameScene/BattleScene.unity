@@ -361,19 +361,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 37222588}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: CharacterManager, Assembly-CSharp
-        m_MethodName: OnButtonClick
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 3
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!222 &37222590
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1660,19 +1648,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 511543636}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: CharacterManager, Assembly-CSharp
-        m_MethodName: OnButtonClick
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 2
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!222 &511543638
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2437,19 +2413,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 650600070}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: CharacterManager, Assembly-CSharp
-        m_MethodName: OnButtonClick
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 4
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!222 &650600072
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -4704,19 +4668,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1397172208}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: CharacterManager, Assembly-CSharp
-        m_MethodName: OnButtonClick
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 5
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!222 &1397172210
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6601,19 +6553,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1806626570}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: CharacterManager, Assembly-CSharp
-        m_MethodName: OnButtonClick
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 6
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!222 &1806626572
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6922,19 +6862,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1870815619}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: CharacterManager, Assembly-CSharp
-        m_MethodName: OnButtonClick
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Attack3
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &1870815619
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7227,19 +7155,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1900378553}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: CharacterManager, Assembly-CSharp
-        m_MethodName: OnButtonClick
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Attack1
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &1900378553
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7359,19 +7275,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1940744645}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: CharacterManager, Assembly-CSharp
-        m_MethodName: OnButtonClick
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Attack2
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &1940744645
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7502,19 +7406,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1961868589}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: CharacterManager, Assembly-CSharp
-        m_MethodName: OnButtonClick
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 1
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!222 &1961868591
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -7830,13 +7722,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2132367322}
-  - component: {fileID: 2132367321}
-  - component: {fileID: 2132367320}
-  - component: {fileID: 2132367318}
-  - component: {fileID: 2132367317}
   - component: {fileID: 2140000000}
   - component: {fileID: 2140000001}
-  - component: {fileID: 2140000002}
   m_Layer: 0
   m_Name: Managers
   m_TagString: Untagged
@@ -7844,89 +7731,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &2132367317
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2132367316}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0170e2aeb98749b48818bb96c4ca1a4a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &2132367318
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2132367316}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b76f348ce2448d34ea94a7bb76c0e60a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  character_hp:
-  - {fileID: 1629088067}
-  - {fileID: 1433219959}
-  - {fileID: 1884490338}
-  - {fileID: 1700965990}
-  - {fileID: 847304716}
-  - {fileID: 1597985950}
-  hp_slider:
-  - {fileID: 2112868409}
-  - {fileID: 1319017722}
-  - {fileID: 316465903}
-  - {fileID: 491966201}
-  - {fileID: 840603033}
-  - {fileID: 1813632468}
-  cost_text:
-  - {fileID: 630293456}
-  - {fileID: 702537226}
-  log_text: {fileID: 1774564587}
-  base_hp_slider: []
-  base_hp_text: []
-  timer_slider: {fileID: 222250393}
-  time_text: {fileID: 409563397}
---- !u!114 &2132367320
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2132367316}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5425bc41b03f82346b76e9c52a521e4b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  constGridData: {fileID: 11400000, guid: ee1b2388513647a47adf3306013a2600, type: 2}
-  battleDataForOnline: {fileID: 11400000, guid: f461e46a45683d946b30a98d1e431be6, type: 2}
-  canvas: {fileID: 1318891755}
---- !u!114 &2132367321
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2132367316}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 708bf11b92a471d4397f3eaa4f3ed3b7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  player_name_texts:
-  - {fileID: 1643739406}
-  - {fileID: 1539785020}
-  characterSmallwindow:
-  - {fileID: 1220754459}
-  - {fileID: 470910967}
-  - {fileID: 1730774631}
-  - {fileID: 569126653}
-  - {fileID: 1399910092}
-  - {fileID: 1266030268}
 --- !u!4 &2132367322
 Transform:
   m_ObjectHideFlags: 0
@@ -7955,15 +7759,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   battleDataForOnline: {fileID: 11400000, guid: f461e46a45683d946b30a98d1e431be6, type: 2}
-  userData: {fileID: 11400000, guid: 154911852e42a4506ad35b5fe940c50e, type: 2}
-  characterData: {fileID: 11400000, guid: 67109e9139ce843fa81d8d69cdfd6a4e, type: 2}
-  gridViewManager: {fileID: 2132367320}
-  characterViewManager: {fileID: 2140000002}
-  uiViewManager: {fileID: 2132367318}
-  baseUIManager: {fileID: 2132367321}
-  onViewChanged:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!114 &2140000001
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7973,33 +7768,65 @@ MonoBehaviour:
   m_GameObject: {fileID: 2132367316}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b0b597258f1345c4ca5a1c7a66b3d44f, type: 3}
+  m_Script: {fileID: 11500000, guid: f3213acd4862f7043834442d5be66db8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  battleDataforOnline: {fileID: 11400000, guid: f461e46a45683d946b30a98d1e431be6, type: 2}
-  roomData: {fileID: 11400000, guid: a95cc37ad29611442a79161eacba49db, type: 2}
-  userData: {fileID: 11400000, guid: 154911852e42a4506ad35b5fe940c50e, type: 2}
-  characterData: {fileID: 11400000, guid: 67109e9139ce843fa81d8d69cdfd6a4e, type: 2}
---- !u!114 &2140000002
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2132367316}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: be988a5f451bf0b4b863d10463d881c3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  characters:
-  - {fileID: 1961868588}
-  - {fileID: 511543635}
-  - {fileID: 37222587}
-  - {fileID: 650600069}
-  - {fileID: 1397172207}
-  - {fileID: 1806626569}
-  characterPosition: []
+  room: {fileID: 11400000, guid: a95cc37ad29611442a79161eacba49db, type: 2}
+  notifications: {fileID: 2140000000}
+  view:
+    canvas: {fileID: 1318891755}
+    piecesRoot: {fileID: 1427061202}
+    skillPanel: {fileID: 966120276}
+    commandArtwork: {fileID: 2800000, guid: 6df27f681f3d466bbad4f518d887601c, type: 3}
+    pieces:
+    - {fileID: 1961868590}
+    - {fileID: 511543637}
+    - {fileID: 37222589}
+    - {fileID: 650600071}
+    - {fileID: 1397172209}
+    - {fileID: 1806626571}
+    skillButtons:
+    - {fileID: 1900378552}
+    - {fileID: 1940744644}
+    - {fileID: 1870815618}
+    hpLabels:
+    - {fileID: 1629088067}
+    - {fileID: 1433219959}
+    - {fileID: 1884490338}
+    - {fileID: 1700965990}
+    - {fileID: 847304716}
+    - {fileID: 1597985950}
+    costs:
+    - {fileID: 630293456}
+    - {fileID: 702537226}
+    names:
+    - {fileID: 1643739406}
+    - {fileID: 1539785020}
+    baseHp:
+    - {fileID: 362418971}
+    - {fileID: 1444433474}
+    hpBars:
+    - {fileID: 2112868409}
+    - {fileID: 1319017722}
+    - {fileID: 316465903}
+    - {fileID: 491966201}
+    - {fileID: 840603033}
+    - {fileID: 1813632468}
+    baseBars:
+    - {fileID: 1590124765}
+    - {fileID: 529548674}
+    portraits:
+    - {fileID: 1220754459}
+    - {fileID: 470910967}
+    - {fileID: 1730774631}
+    - {fileID: 569126653}
+    - {fileID: 1399910092}
+    - {fileID: 1266030268}
+    log: {fileID: 1774564587}
+    clock: {fileID: 409563397}
+    turnClock: {fileID: 222250393}
+    art: {fileID: 11400000, guid: 67109e9139ce843fa81d8d69cdfd6a4e, type: 2}
+    tiles: {fileID: 11400000, guid: ee1b2388513647a47adf3306013a2600, type: 2}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

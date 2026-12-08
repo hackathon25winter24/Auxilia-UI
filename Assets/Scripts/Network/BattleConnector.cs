@@ -6,7 +6,7 @@ using UnityEngine;
 using Game.Network.V2;
 
 /// <summary>V2 transport. Every successful response is stored before any view notification.</summary>
-public class BattleConnector : MonoBehaviour
+public partial class BattleConnector : MonoBehaviour
 {
     private NetworkClientCore core;
     private BattleServiceV2.BattleServiceV2Client client;
@@ -33,6 +33,7 @@ public class BattleConnector : MonoBehaviour
         if (Data == data) return;
         StopStream().Forget();
         roomGeneration++;
+        pendingAttack = null;
         activeRoom = 0;
         Data = data;
         Data.ResetRuntime();
@@ -44,6 +45,7 @@ public class BattleConnector : MonoBehaviour
         if (activeRoom == roomId) return;
         StopStream().Forget();
         roomGeneration++;
+        pendingAttack = null;
         activeRoom = roomId;
         Data.ResetRuntime();
     }

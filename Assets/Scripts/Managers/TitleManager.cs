@@ -43,7 +43,8 @@ public class TitleManager : MonoBehaviour
     }
     private void OnDestroy() // 終了時にイベント登録を解除する
     {
-        inputManager.OnMouseLeftButtonClicked += OnClick;
-        inputManager.OnMouseRightButtonClicked += OnClick;
+        if (inputManager == null) return;
+        inputManager.OnMouseLeftButtonClicked -= OnClick;
+        inputManager.OnMouseRightButtonClicked -= OnClick;
     }
 }
