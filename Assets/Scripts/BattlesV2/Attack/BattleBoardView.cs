@@ -251,13 +251,13 @@ public sealed class BattleBoardView
     }
     public void RenderAim(AttackPreview preview, bool myTurn, bool moving)
     {
-        bool showCommands = preview.Actor != null && !moving;
+        bool showCommands = preview.Actor != null && preview.Skill < 0 && !moving;
         skillPanel.gameObject.SetActive(showCommands);
         if (showCommands)
         {
             displayNames.TryGetValue(preview.Actor.Id, out var name);
             bool actorOnLeft = ToBoard(preview.Actor.Position).X < AttackBoard.Width / 2;
-            popup.Show(name ?? preview.Actor.Definition, actorOnLeft ? 1 : -1, canvas);
+            popup.Show(name ?? preview.Actor.Definition, Pixel(ToBoard(preview.Actor.Position)), actorOnLeft ? 1 : -1, canvas);
         }
         confirm.gameObject.SetActive(preview.Skill >= 0);
         cancel.gameObject.SetActive(preview.Actor != null);
@@ -302,6 +302,7 @@ public sealed class BattleBoardView
     }
     public void Tick()
     {
+        popup.PlaceBesidePiece(canvas.rect.size);
         if (deadline != default)
         {
             var seconds = Mathf.Max(0, (float)(deadline - DateTimeOffset.UtcNow).TotalSeconds);

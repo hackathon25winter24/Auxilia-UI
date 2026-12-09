@@ -10,6 +10,9 @@ public sealed class BattleCommandPopup
     private readonly Texture2D artwork;
     private readonly TMP_Text title;
     private const float Scale = .32f;
+    private float side;
+    private Vector2 pieceCenter;
+    private Vector2 previousCanvasSize;
 
     public BattleCommandPopup(RectTransform panel, Texture2D artwork, TMP_FontAsset font)
     {
@@ -45,12 +48,28 @@ public sealed class BattleCommandPopup
         return Text(rect, font, new Rect(125, 4, 348, 81));
     }
 
-    public void Show(string name, float boardSide, RectTransform canvas)
+    public void Show(string name, Vector2 center, float boardSide, RectTransform canvas)
     {
         title.text = name;
-        float halfWidth = panel.sizeDelta.x / 2;
-        float x = Mathf.Min(halfWidth + 204, canvas.rect.width / 2 - halfWidth - 4);
-        panel.anchoredPosition = new Vector2(boardSide * x, 0);
+        side = boardSide;
+        pieceCenter = center;
+        previousCanvasSize = Vector2.zero;
+        PlaceBesidePiece(canvas.rect.size);
+    }
+
+    public void PlaceBesidePiece(Vector2 canvasSize)
+    {
+        if (!panel.gameObject.activeInHierarchy || canvasSize == previousCanvasSize || canvasSize.x <= 0 || canvasSize.y <= 0) return;
+        previousCanvasSize = canvasSize;
+        const float halfCell = 25;
+        const float gap = 4;
+        float nearEdge = pieceCenter.x + side * (halfCell + gap);
+        float space = canvasSize.x / 2 - side * nearEdge - gap;
+        float scale = Mathf.Min(1, space / panel.sizeDelta.x, (canvasSize.y - 2 * gap) / panel.sizeDelta.y);
+        panel.localScale = Vector3.one * scale;
+        Vector2 halfPanel = panel.sizeDelta * (scale / 2);
+        float verticalLimit = Mathf.Max(0, canvasSize.y / 2 - halfPanel.y - gap);
+        panel.anchoredPosition = new Vector2(nearEdge + side * halfPanel.x, Mathf.Clamp(pieceCenter.y, -verticalLimit, verticalLimit));
     }
 
     private void Slice(RectTransform parent, Rect destination, Rect source)

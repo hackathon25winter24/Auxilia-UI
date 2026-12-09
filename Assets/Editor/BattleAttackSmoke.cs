@@ -98,9 +98,13 @@ public static class BattleAttackSmoke
             await UniTask.NextFrame();
 
             var input = Object.FindFirstObjectByType<BattleInputManager>();
-            input.enabled = false;
-            input.enabled = true;
-            await UniTask.NextFrame();
+            // Re-entry refreshes the stream. Exercise it separately from the lost-reply case.
+            if (mirrored)
+            {
+                input.enabled = false;
+                input.enabled = true;
+                await UniTask.NextFrame();
+            }
             DropFirstAttackReply transport = null;
             if (!mirrored)
             {
@@ -120,11 +124,20 @@ public static class BattleAttackSmoke
             view.skill_used += () => displayed++;
             Click(GameObject.Find("Character1").GetComponent<Button>());
             await UniTask.NextFrame();
-            Click(GameObject.Find("Attack-one").GetComponent<Button>());
-            // Exercise the same key-command handler as Update without OS focus in batch mode.
+            // Use a directional skill to check that the visible range follows the key.
+            // From either player's perspective Berenice starts at screen cell (0, 4).
+            Click(GameObject.Find("Attack-two").GetComponent<Button>());
+            var above = GameObject.Find("Cell-0-1").transform.Find("Aim").GetComponent<Image>();
+            var right = GameObject.Find("Cell-3-4").transform.Find("Aim").GetComponent<Image>();
             input.SendMessage("OnDirectionKey", Key.W);
+            Require(above.enabled && !right.enabled, "W highlights the cells above the actor");
             input.SendMessage("OnDirectionKey", Key.D);
+            Require(right.enabled && !above.enabled, "D replaces the upward preview with the rightward preview");
             Require(data.State.Revision == revision, "Aiming must stay local");
+            Click(GameObject.Find("取消").GetComponent<Button>());
+            Click(GameObject.Find("Character1").GetComponent<Button>());
+            await UniTask.NextFrame();
+            Click(GameObject.Find("Attack-one").GetComponent<Button>());
             var target = GameObject.Find("Cell-" + (mirrored ? 7 - tile.X : tile.X) + "-" + tile.Y).GetComponent<Button>();
             Require(target.transform.Find("Aim").GetComponent<Image>().enabled, "Target exists");
             await UniTask.NextFrame();
